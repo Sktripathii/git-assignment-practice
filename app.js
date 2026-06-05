@@ -1,8 +1,3 @@
 function login() {
-  console.log("login feature");
+  console.log("Login UI from main branch");
 }
-
-function debug() {
-  console.log("debug fix");
-}
-
